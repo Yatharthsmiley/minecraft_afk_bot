@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "TheRealmOfTwoBenches.aternos.me:39336",
+    "ip": "TheRealmOfTwoBenches.aternos.me",
     "port": 39336,
     "version": "1.20.1",
     "try-creative": false

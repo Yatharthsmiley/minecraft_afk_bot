@@ -1,7 +1,7 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "Afk Bot",
     "password": "",
     "type": "offline"
   },
@@ -33,7 +33,6 @@
       "messages": [
         "I'm a regular player",
         "honor ur daddy yatharth!",
-        "bahhahahahhahahah"
       ]
     },
     "chat-log": true,
